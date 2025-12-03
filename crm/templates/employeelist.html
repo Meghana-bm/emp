@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container{
+        width:100%;
+        display: flex;
+        justify-content: center;
+    }
+</style>
+<body>
+    <h2 style="text-align:center;">Employee Data</h2>
+    <div class="container">
+    <table style="width:60%; border-collapse:collapse; margin:20px; background-color:beige; text-align: center;">
+        <th>Name</th>
+        <th>Role</th>
+        <th>Place</th>
+        <th>Salary</th>
+        {% for emp in data %}
+        <tr>
+            <td>{{emp.name}}</td>
+            <td>{{emp.role}}</td>
+            <td>{{emp.place}}</td>
+            <td>{{emp.salary}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    </div>
+</body>
+</html>
